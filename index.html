@@ -367,7 +367,7 @@ function wellColor(v){if(v===0)return css('--dry');if(v<1)return css('--w1');if(
 function boreColor(v){ // depth to water, m bgl
   if(v<5)return css('--w4');if(v<10)return css('--w3');if(v<20)return css('--w2');return css('--w1')}
 function legend(){
-  $('#legend').innerHTML=[['--dry','Dry'],['--w1','Under 1 ft'],['--w2','1–3 ft'],['--w3','3–6 ft'],['--w4','6 ft or more']].map(([c,t])=>`<span><i style="background:var(${c})"></i>${t}</span>`).join('')+
+  $('#legend').innerHTML=[['--dry','No standing water (drained)'],['--w1','Under 1 ft'],['--w2','1–3 ft'],['--w3','3–6 ft'],['--w4','6 ft or more']].map(([c,t])=>`<span><i style="background:var(${c})"></i>${t}</span>`).join('')+
   `<span class="small" style="flex-basis:100%">Borewells (purple ring) are coloured by depth to water: darker blue is shallower (under 5 m), pale is deeper than 20 m. CGWB: blue ring telemetric, dark ring manual.</span>`+
   `<span class="small" style="flex-basis:100%"><b>OBD sites</b> by financial year completed: <i style="background:#a9c98a"></i>to 2021-22 <i style="background:#79a84c"></i>2022-23 <i style="background:#4f8f22"></i>2023-24 <i style="background:#2f5e12"></i>2024-25; size shows the number of wells.</span>`+
   `<span class="small" style="flex-basis:100%"><b>Stage of extraction</b>: <i style="background:#c0392b"></i>over-exploited (above 100%) <i style="background:#e67e22"></i>critical <i style="background:#f1c40f"></i>semi-critical <i style="background:#27ae60"></i>safe.</span>`+
